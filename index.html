@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Mandiri</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            max-width: 450px;
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .header {
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #444;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        .produk-section {
+            text-align: center;
+            border-bottom: 2px dashed #ddd;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .foto-produk {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            background-color: #eee;
+        }
+        .nama-produk {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin: 10px 0 5px 0;
+            color: #222;
+        }
+        .deskripsi-produk {
+            font-size: 0.95em;
+            color: #666;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+        .harga-produk {
+            font-size: 1.6em;
+            font-weight: bold;
+            color: #2b6cb0;
+            margin-bottom: 10px;
+        }
+        .pembayaran-section {
+            background: #fff;
+        }
+        .sub-total {
+            text-align: center;
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .qris-box {
+            border: 2px dashed #cbd5e0;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .qris-img {
+            width: 80%;
+            max-width: 200px;
+            margin: 10px 0;
+        }
+        .gpn-tag {
+            background: #e2e8f0;
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-size: 0.8em;
+            color: #4a5568;
+            font-weight: bold;
+        }
+        .cara-bayar {
+            background: #fffaf0;
+            border-left: 4px solid #dd6b20;
+            padding: 15px;
+            font-size: 0.9em;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        .cara-bayar ol {
+            margin: 5px 0 0 20px;
+            padding: 0;
+        }
+        .cara-bayar li {
+            margin-bottom: 5px;
+            color: #4a5568;
+        }
+        .btn-wa {
+            display: block;
+            background-color: #48bb78;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">KATALOG MANDIRI</div>
+
+    <!-- BAGIAN DAFTAR PRODUK (Silakan ganti teksnya di bawah ini) -->
+    <div class="produk-section">
+        <!-- Gantilah 'foto-produk.jpg' dengan nama file foto jualanmu jika ada -->
+        <img src="foto-produk.jpg" alt="Foto Produk" class="foto-produk">
+        <div class="nama-produk">Nama Produk Jualanmu</div>
+        <div class="deskripsi-produk">
+            Tuliskan deskripsi produk kamu di sini. Misalnya: Bahan premium, ukuran pas untuk kuliah, kualitas terjamin, dan nyaman digunakan sehari-hari.
+        </div>
+        <div class="harga-produk">Rp50.000</div>
+    </div>
+
+    <!-- BAGIAN PEMBAYARAN -->
+    <div class="pembayaran-section">
+        <div class="sub-total">Total Pembayaran: <strong>Rp50.000</strong></div>
+        
+        <div class="qris-box">
+            <div><span class="gpn-tag">GPN • QRIS • SEMUA ELEKTRONIK</span></div>
+            <!-- Memanggil file barcode QRIS milikmu -->
+            <img src="null-20260429-WA0045..." alt="Scan QRIS untuk Bayar" class="qris-img">
+            <div><strong>Scan QRIS di atas untuk Bayar</strong></div>
+        </div>
+
+        <div class="cara-bayar">
+            <strong>Cara Pembayaran:</strong>
+            <ol>
+                <li>Simpan atau screenshot gambar QRIS di atas.</li>
+                <li>Buka aplikasi M-Banking atau E-Wallet (Dana, Ovo, GoPay, dll).</li>
+                <li>Scan / masukkan gambar QRIS dari galeri HP kamu.</li>
+                <li>Selesai bayar, klik tombol di bawah untuk konfirmasi ke WhatsApp.</li>
+            </ol>
+        </div>
+
+        <!-- Masukkan nomor WA kamu di dalam link di bawah ini setelah kata phone= -->
+        <a href="https://api.whatsapp.com/send?phone=628xxxxxxxxxx&text=Halo%20kak,%20saya%20sudah%20transfer%20untuk%20pembelian%20produk." class="btn-wa">
+            ✅ Konfirmasi Pembayaran via WA
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
